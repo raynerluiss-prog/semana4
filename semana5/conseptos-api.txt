@@ -1,0 +1,5 @@
+1. ¿Qué hace esta ruta? 
+Recibe información (un mensaje) enviada por el usuario de forma oculta (POST) y responde con un formato JSON confirmando que el reporte fue recibido.
+
+2. ¿Para qué podría servir en una aplicación comunitaria?
+Serviría para que los vecinos envíen reportes de daños, quejas o alertas de seguridad de forma privada, sin que se publique inmediatamente a la vista de todos.

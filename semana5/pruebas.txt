@@ -1,0 +1,3 @@
+- En http://localhost:3000 aparece el mensaje "Servidor activo".
+- En http://localhost:3000/saludo aparece el mensaje "Hola comunidad".
+- En http://localhost:3000/mensaje/juan aparece "Hola juan", ya que toma la palabra "juan" de la URL y la usa en el saludo.
